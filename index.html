@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Houssam Nassih - Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=2">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
 <body>
@@ -102,122 +102,201 @@
 
         <section id="projects">
             <div class="container">
-                <h2>Expériences Académiques & Professionnelles</h2>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-dumbbell"></i>
+                <h2>Expériences</h2>
+                <div class="experience-nav">
+                    <a href="#professional-experience" class="experience-pill">
+                        <i class="fas fa-briefcase"></i> Expériences Professionnelles
+                    </a>
+                    <a href="#academic-experience" class="experience-pill">
+                        <i class="fas fa-graduation-cap"></i> Expériences Académiques
+                    </a>
+                </div>
+
+                <div class="experience-subsection" id="professional-experience">
+                    <div class="subsection-header">
+                        <div class="subsection-title-group">
+                            <div class="subsection-icon professional-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <h3>Expériences Professionnelles</h3>
                         </div>
-                        <h3>Gestion d'une salle de sport</h3>
-                        <p class="project-date">2024</p>
-                        <p>Développement d'un site web en PHP avec base de données pour gérer les abonnements, les utilisateurs et les services proposés.</p>
-                        <div class="project-tags">
-                            <span>PHP</span>
-                            <span>MySQL</span>
-                            <span>Web</span>
+                        <span class="subsection-badge">2 stages</span>
+                    </div>
+                    <div class="projects-grid professional-grid">
+                        <div class="project-card professional-card">
+                            <div class="project-icon">
+                                <i class="fas fa-ship"></i>
+                            </div>
+                            <h4>Stage – Marsa Maroc</h4>
+                            <p class="project-date">2026</p>
+                            <p>Développement d'une solution d'intelligence opérationnelle combinant un dashboard BI (355k+ enregistrements / 9,17M tonnes) et une architecture RAG locale (FastAPI, React.js, Ollama), optimisée via le benchmark rigoureux de 20+ techniques de chunking, embedding et retrieval.</p>
+                            <div class="project-tags">
+                                <span>Stage</span>
+                                <span>RAG / Ollama</span>
+                                <span>FastAPI</span>
+                                <span>React.js</span>
+                                <span>Power BI</span>
+                            </div>
+                        </div>
+
+                        <div class="project-card professional-card">
+                            <div class="project-icon">
+                                <i class="fas fa-user-md"></i>
+                            </div>
+                            <h4>Stage d'observation – Sa.global Morocco</h4>
+                            <p class="project-date">2025</p>
+                            <p>Réalisation d'une application Power Apps pour les visiteurs médicaux.</p>
+                            <div class="project-tags">
+                                <span>Power Apps</span>
+                                <span>Stage</span>
+                                <span>Microsoft</span>
+                            </div>
                         </div>
                     </div>
+                </div>
 
-                    <div class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-book"></i>
+                <div class="experience-subsection" id="academic-experience">
+                    <div class="subsection-header">
+                        <div class="subsection-title-group">
+                            <div class="subsection-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h3>Expériences Académiques</h3>
                         </div>
-                        <h3>Application de gestion de bibliothèque</h3>
-                        <p class="project-date">2024</p>
-                        <p>Création d'une application web avec HTML, CSS et JavaScript. Projet axé sur le front-end et la gestion de contenus dynamiques.</p>
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
+                        <span class="subsection-badge">8 projets</span>
                     </div>
+                    <div class="projects-grid">
+                        <div class="project-card">
+                            <div class="project-icon">
+                                <i class="fas fa-layer-group"></i>
+                            </div>
+                            <h4>Plateforme Big Data &amp; IA — Smart Job Matching</h4>
+                            <p class="project-date">2026</p>
+                            <ul class="project-bullets">
+                                <li>Développement d'un Lakehouse sous Docker selon l'architecture Lambda et Médaillon (Bronze/Silver/Gold) avec PySpark et Delta Lake.</li>
+                                <li>Ingestion streaming (Kafka), contrôle qualité (Great Expectations) et mise en conformité RGPD (hachage SHA-256, masquage des données sensibles).</li>
+                                <li>Modélisation prédictive de recommandation (Spark MLlib - Random Forest, Spark SQL) avec tracking MLflow et orchestration Apache Airflow.</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span>PySpark</span>
+                                <span>Kafka</span>
+                                <span>Delta Lake</span>
+                                <span>Airflow</span>
+                                <span>Spark MLlib</span>
+                                <span>MLflow</span>
+                                <span>Great Expectations</span>
+                                <span>Docker</span>
+                            </div>
+                        </div>
 
-                    <div class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-pills"></i>
+                        <div class="project-card">
+                            <div class="project-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <h4>Assistant documentaire multi-agent intégrant RAG multimodal et Fine-tuning</h4>
+                            <p class="project-date">2026</p>
+                            <ul class="project-bullets">
+                                <li>Développement d'un moteur RAG multimodal permettant le diagnostic de pannes industrielles par texte et par photo (Text-to-Image / Image-to-Image).</li>
+                                <li>Sécurisation des accès documentaires par pré-filtrage vectoriel RBAC dans Qdrant et fusion de résultats par l'algorithme RRF (k = 60).</li>
+                                <li>Atteinte de 80% de Recall@5 et 0.808 MRR@10 ; déploiement via conteneurisation Docker, API REST FastAPI et UI Streamlit.</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span>RAG Multimodal</span>
+                                <span>Fine-tuning</span>
+                                <span>MLOps</span>
+                                <span>MCP</span>
+                                <span>Qdrant</span>
+                                <span>FastAPI</span>
+                                <span>Streamlit</span>
+                                <span>Docker</span>
+                            </div>
                         </div>
-                        <h3>Plateforme de gestion de pharmacie</h3>
-                        <p class="project-date">2025</p>
-                        <p>Développement d'une application web avec Django (Python), incluant la gestion des stocks, des ordonnances et des utilisateurs.</p>
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>Django</span>
-                            <span>PostgreSQL</span>
-                        </div>
-                    </div>
 
-                    <div class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-desktop"></i>
+                        <div class="project-card">
+                            <div class="project-icon">
+                                <i class="fas fa-coins"></i>
+                            </div>
+                            <h4>Plateforme Big Data d'analyse des transactions financières</h4>
+                            <p class="project-date">2026</p>
+                            <p>Conception et mise en œuvre d'une plateforme Big Data d'analyse des transactions financières personnelles, intégrant Kafka, PySpark, Data Lake, architecture Médaillon (Bronze/Silver/Gold), PostgreSQL et dashboards Power BI pour le traitement temps réel et l'aide à la décision.</p>
+                            <div class="project-tags">
+                                <span>Big Data</span>
+                                <span>Kafka</span>
+                                <span>PySpark</span>
+                                <span>Data Lake</span>
+                                <span>PostgreSQL</span>
+                                <span>Power BI</span>
+                            </div>
                         </div>
-                        <h3>Application Desktop (Python & Intelligence Artificielle)</h3>
-                        <p class="project-date">2025</p>
-                        <p>Développement d'une application desktop intégrant des algorithmes d'IA pour résoudre des problématiques concrètes.</p>
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>Intelligence Artificielle</span>
-                            <span>Desktop</span>
-                        </div>
-                    </div>
 
-                    <div class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-user-md"></i>
+                        <div class="project-card">
+                            <div class="project-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h4>Solution d'aide à la décision pour entraîneurs sportifs</h4>
+                            <p class="project-date">2026</p>
+                            <p>Création d'une solution innovante d'aide à la décision pour les entraîneurs sportifs basée sur l'analyse de données et l'intelligence artificielle.</p>
+                            <div class="project-tags">
+                                <span>Intelligence Artificielle</span>
+                                <span>Analyse de données</span>
+                                <span>Aide à la décision</span>
+                            </div>
                         </div>
-                        <h3>Stage d'observation – Sa.global Morocco</h3>
-                        <p class="project-date">2025</p>
-                        <p>Réalisation d'une application Power Apps pour les visiteurs médicaux.</p>
-                        <div class="project-tags">
-                            <span>Power Apps</span>
-                            <span>Stage</span>
-                            <span>Microsoft</span>
-                        </div>
-                    </div>
 
-                    <div class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-brain"></i>
+                        <div class="project-card">
+                            <div class="project-icon">
+                                <i class="fas fa-desktop"></i>
+                            </div>
+                            <h4>Application Desktop (Python &amp; Intelligence Artificielle)</h4>
+                            <p class="project-date">2025</p>
+                            <p>Développement d'une application desktop intégrant des algorithmes d'IA pour résoudre des problématiques concrètes.</p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>Intelligence Artificielle</span>
+                                <span>Desktop</span>
+                            </div>
                         </div>
-                        <h3>Solution d'aide à la décision pour entraîneurs sportifs</h3>
-                        <p class="project-date">2026</p>
-                        <p>Création d'une solution innovante d'aide à la décision pour les entraîneurs sportifs basée sur l'analyse de données et l'intelligence artificielle.</p>
-                        <div class="project-tags">
-                            <span>Intelligence Artificielle</span>
-                            <span>Analyse de données</span>
-                            <span>Aide à la décision</span>
-                        </div>
-                    </div>
 
-                    <div class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-coins"></i>
+                        <div class="project-card">
+                            <div class="project-icon">
+                                <i class="fas fa-pills"></i>
+                            </div>
+                            <h4>Plateforme de gestion de pharmacie</h4>
+                            <p class="project-date">2025</p>
+                            <p>Développement d'une application web avec Django (Python), incluant la gestion des stocks, des ordonnances et des utilisateurs.</p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>Django</span>
+                                <span>PostgreSQL</span>
+                            </div>
                         </div>
-                        <h3>Plateforme Big Data d'analyse des transactions financières</h3>
-                        <p class="project-date">2026</p>
-                        <p>Conception et mise en œuvre d'une plateforme Big Data d'analyse des transactions financières personnelles, intégrant Kafka, PySpark, Data Lake, architecture Médaillon (Bronze/Silver/Gold), PostgreSQL et dashboards Power BI pour le traitement temps réel et l'aide à la décision.</p>
-                        <div class="project-tags">
-                            <span>Big Data</span>
-                            <span>Kafka</span>
-                            <span>PySpark</span>
-                            <span>Data Lake</span>
-                            <span>PostgreSQL</span>
-                            <span>Power BI</span>
-                        </div>
-                    </div>
 
-                    <div class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-ship"></i>
+                        <div class="project-card">
+                            <div class="project-icon">
+                                <i class="fas fa-book"></i>
+                            </div>
+                            <h4>Application de gestion de bibliothèque</h4>
+                            <p class="project-date">2024</p>
+                            <p>Création d'une application web avec HTML, CSS et JavaScript. Projet axé sur le front-end et la gestion de contenus dynamiques.</p>
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
                         </div>
-                        <h3>Stage – Marsa Maroc</h3>
-                        <p class="project-date">2026</p>
-                        <p>Développement d'une solution d'intelligence opérationnelle combinant un dashboard BI (355k+ enregistrements / 9,17M tonnes) et une architecture RAG locale (FastAPI, React.js, Ollama), optimisée via le benchmark rigoureux de 20+ techniques de chunking, embedding et retrieval.</p>
-                        <div class="project-tags">
-                            <span>Stage</span>
-                            <span>RAG / Ollama</span>
-                            <span>FastAPI</span>
-                            <span>React.js</span>
-                            <span>Power BI</span>
+
+                        <div class="project-card">
+                            <div class="project-icon">
+                                <i class="fas fa-dumbbell"></i>
+                            </div>
+                            <h4>Gestion d'une salle de sport</h4>
+                            <p class="project-date">2024</p>
+                            <p>Développement d'un site web en PHP avec base de données pour gérer les abonnements, les utilisateurs et les services proposés.</p>
+                            <div class="project-tags">
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                                <span>Web</span>
+                            </div>
                         </div>
                     </div>
                 </div>
